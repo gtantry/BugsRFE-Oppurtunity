@@ -1,0 +1,38 @@
+{
+  "groups": [
+    {
+      "managerUid": "mgr-one",
+      "managerName": "Manager One",
+      "managerEmail": "manager.one@example.com",
+      "engineers": [
+        {
+          "uid": "eng-a",
+          "name": "Engineer A",
+          "email": "engineer.a@example.com",
+          "jobTitle": "Software Maintenance Engineer"
+        },
+        {
+          "uid": "eng-b",
+          "name": "Engineer B",
+          "email": "engineer.b@example.com",
+          "jobTitle": "Technical Support Engineer"
+        }
+      ]
+    },
+    {
+      "managerUid": "mgr-two",
+      "managerName": "Manager Two",
+      "managerEmail": "manager.two@example.com",
+      "engineers": [
+        {
+          "uid": "eng-c",
+          "name": "Engineer C",
+          "email": "engineer.c@example.com",
+          "jobTitle": "Associate Technical Support Engineer"
+        }
+      ]
+    }
+  ],
+  "engineerCount": 3,
+  "managerCount": 2
+}

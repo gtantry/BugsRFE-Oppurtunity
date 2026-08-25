@@ -1,0 +1,8 @@
+{
+  "jiraBaseUrl": "https://your-instance.atlassian.net",
+  "email": "you@company.com",
+  "apiToken": "",
+  "authMode": "basic",
+  "bugIssueTypes": "Bug",
+  "rfeIssueTypes": "Feature Request,RFE"
+}
